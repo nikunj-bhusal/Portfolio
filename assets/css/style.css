@@ -12,30 +12,26 @@ body {
   color: #1b2622;
 }
 
-/* Navbar */
 nav {
   background-color: #fafdfb;
   border-bottom: 2px solid #dce8e1;
   padding: 16px 36px;
   display: flex;
   align-items: center;
-  gap: 24px;
+  justify-content: center;
+  gap: 10vw;
   flex-wrap: wrap;
-}
-
-nav > span {
-  color: #1b2622;
-  font-size: 20px;
-  font-weight: 700;
-  margin-right: auto;
 }
 
 nav a {
   color: #485b54;
   text-decoration: none;
-  font-size: 15px;
+  font-size: larger;
   font-weight: 500;
   padding-bottom: 4px;
+  transition: 0.4s;
+  font-weight: bold;
+  text-transform: uppercase;
 }
 
 nav a:hover {
@@ -45,10 +41,9 @@ nav a:hover {
 nav a.active {
   color: #008759;
   font-weight: 700;
-  border-bottom: 2px solid #00a36c;
+  border-bottom: 3px solid #00a36c;
 }
 
-/* Main container */
 main {
   max-width: 940px;
   margin: 44px auto;
@@ -60,7 +55,7 @@ main {
   padding: 58px 0 64px;
 }
 
-.home-hero img[alt="pfp"] {
+.home-hero img {
   width: 150px;
   height: 150px;
   border-radius: 50%;
@@ -76,7 +71,6 @@ main {
   font-size: 38px;
   line-height: 1.25;
   font-weight: 700;
-  color: #1b2622;
   margin-bottom: 8px;
 }
 
@@ -110,6 +104,7 @@ main {
 .btn-primary {
   background-color: #00a36c;
   color: #ffffff;
+  transition: 0.4s;
 }
 
 .btn-primary:hover {
@@ -120,13 +115,13 @@ main {
   background-color: #fafdfb;
   color: #008759;
   border: 1px solid #00a36c;
+  transition: 0.4s;
 }
 
 .btn-secondary:hover {
   background-color: #e6f4ee;
 }
 
-/* Centered page titles */
 .page-title {
   display: block;
   text-align: center;
@@ -145,7 +140,6 @@ main {
   margin-bottom: 30px;
 }
 
-/* About section */
 .about-section {
   max-width: 740px;
   margin: 0 auto;
@@ -177,7 +171,6 @@ main {
   margin: 34px 0;
 }
 
-/* Contact section centered cleanly */
 .contact-section {
   max-width: 540px;
   margin: 0 auto;
@@ -224,6 +217,7 @@ textarea:focus {
 
 textarea {
   min-height: 120px;
+  max-height: 240px;
   resize: vertical;
 }
 
@@ -240,6 +234,7 @@ input[type="button"] {
   font-size: 15px;
   font-weight: 700;
   cursor: pointer;
+  transition: 0.4s;
 }
 
 input[type="submit"]:hover,
@@ -251,13 +246,13 @@ input[type="reset"] {
   background-color: #fafdfb;
   color: #008759;
   border: 1px solid #00a36c;
+  transition: 0.4s;
 }
 
 input[type="reset"]:hover {
   background-color: #e6f4ee;
 }
 
-/* Projects grid & cards */
 .cards {
   display: flex;
   flex-wrap: wrap;
@@ -303,7 +298,6 @@ input[type="reset"]:hover {
   text-decoration: underline;
 }
 
-/* Footer */
 footer {
   background-color: #e8f1ec;
   border-top: 1px solid #d4e3da;
@@ -327,6 +321,7 @@ footer {
 .profile-icon {
   filter: invert(32%) sepia(96%) saturate(1352%) hue-rotate(138deg)
     brightness(93%) contrast(101%);
+  transition: 0.4s;
 }
 
 .profile-icon:hover {
