@@ -32,39 +32,62 @@
             <div class="tech-used">C/C++</div>
             <div class="tech-used">Rust</div>
         </div>
-
         <div class="line"></div>
 
         <div id="contact" class="contact-section">
             <strong class="contact-heading">Contact Me</strong>
+            <span class="contact-subtext">Feel free to reach out for work, collaboration, or feedback.</span>
             <form action="https://api.web3forms.com/submit" method="POST">
                 <input type="hidden" name="access_key" value="76a66bd5-49c3-4f0a-bdd4-0db6af592658">
-                <label for="name">Name</label>
-                <input type="text" name="name" id="name" placeholder="Your name" required>
-                <br><br>
 
-                <label for="email">Email</label>
-                <input type="email" name="email" id="email" placeholder="Your email" required>
-                <br><br>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" name="name" id="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Your email" required>
+                    </div>
+                </div>
 
-                <label for="msg">Message</label>
-                <textarea name="msg" id="msg" placeholder="Your message..." required></textarea>
-                <br>
+                <div class="form-group">
+                    <label for="reason">Reason for Contact</label>
+                    <select name="reason" id="reason" required>
+                        <option value="" disabled selected>Select a topic</option>
+                        <option value="Work">Work / Internship</option>
+                        <option value="Collaboration">Project Collaboration</option>
+                        <option value="Suggestion">Suggestion / Feedback</option>
+                        <option value="General">General Inquiry</option>
+                    </select>
+                </div>
 
-                <input type="reset" value="Reset">
-                <input type="submit" value="Send Message">
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" name="subject" id="subject" placeholder="Brief subject line">
+                </div>
+
+                <div class="form-group">
+                    <label for="msg">Message</label>
+                    <textarea name="msg" id="msg" placeholder="Your message..." required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <input type="reset" value="Reset">
+                    <input type="submit" value="Send Message">
+                </div>
             </form>
         </div>
     </main>
 
     <footer>
         <div class="footer-links">
-            <a href="https://github.com/nikunj-bhusal" target="_blank">
-                <img src="assets/icons/square-github-brands-solid-full.svg" alt="GitHub icon" width="50" height="50"
+            <a href="https://github.com/nikunj-bhusal" target="_blank" aria-label="GitHub">
+                <img src="assets/icons/square-github-brands-solid-full.svg" alt="GitHub icon" width="28" height="28"
                     class="profile-icon">
             </a>
-            <a href="https://www.linkedin.com/in/nikunj-bhusal-66ab353b2/">
-                <img src="assets/icons/square-linkedin-brands-solid-full.svg" alt="LinkedIn icon" width="50" height="50"
+            <a href="https://www.linkedin.com/in/nikunj-bhusal-66ab353b2/" target="_blank" aria-label="LinkedIn">
+                <img src="assets/icons/square-linkedin-brands-solid-full.svg" alt="LinkedIn icon" width="28" height="28"
                     class="profile-icon">
             </a>
         </div>
