@@ -1,16 +1,14 @@
 :root {
   --bg-page: #edf5f0;
   --bg-surface: #e2efe7;
-  --bg-surface-elevated: #d6e7dc;
-  --border-soft: #bfd8c9;
+  --border: #bfd8c9;
   --border-strong: #9cc2ab;
 
-  --text-main: #182822;
+  --text: #182822;
   --text-muted: #466055;
-  --accent-primary: #2f8f63;
-  --accent-hover: #23734f;
-  --accent-pill-bg: #cce5d6;
-  --accent-pill-text: #163b2a;
+  --accent: #2f8f63;
+  --accent-dark: #23734f;
+  --accent-soft: #cce5d6;
 }
 
 * {
@@ -23,7 +21,7 @@ body {
   font-family: "Plus Jakarta Sans", Helvetica, Arial, sans-serif;
   font-size: 16px;
   line-height: 1.65;
-  color: var(--text-main);
+  color: var(--text);
   background-color: var(--bg-page);
   min-height: 100vh;
   display: flex;
@@ -42,7 +40,7 @@ nav {
   justify-content: center;
   gap: 8px;
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-soft);
+  border: 1px solid var(--border);
   border-radius: 999px;
 }
 
@@ -61,13 +59,13 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--text-main);
-  background-color: var(--accent-pill-bg);
+  color: var(--text);
+  background-color: var(--accent-soft);
 }
 
 nav a.active {
-  color: var(--accent-pill-text);
-  background-color: var(--accent-pill-bg);
+  color: var(--accent-dark);
+  background-color: var(--accent-soft);
   border: 1px solid var(--border-strong);
 }
 
@@ -85,7 +83,7 @@ main {
   justify-content: space-between;
   gap: 56px;
   padding: 52px 8px 64px;
-  border-bottom: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border);
 }
 
 .hero-text {
@@ -98,7 +96,7 @@ main {
   font-size: 44px;
   line-height: 1.15;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text);
   margin-bottom: 10px;
 }
 
@@ -106,7 +104,7 @@ main {
   display: inline-block;
   font-size: 18px;
   font-weight: 600;
-  color: var(--accent-primary);
+  color: var(--accent);
   margin-bottom: 18px;
 }
 
@@ -156,23 +154,23 @@ main {
 }
 
 .btn-primary {
-  background-color: var(--accent-primary);
+  background-color: var(--accent);
   color: #f3faf6;
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-hover);
+  background-color: var(--accent-dark);
   transform: translateY(-2px);
 }
 
 .btn-secondary {
   background-color: var(--bg-page);
-  color: var(--accent-primary);
+  color: var(--accent);
   border: 1px solid var(--border-strong);
 }
 
 .btn-secondary:hover {
-  background-color: var(--accent-pill-bg);
+  background-color: var(--accent-soft);
   transform: translateY(-2px);
 }
 
@@ -182,7 +180,7 @@ main {
   font-size: 34px;
   line-height: 1.25;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text);
   margin-bottom: 8px;
 }
 
@@ -198,14 +196,14 @@ main {
   max-width: 760px;
   margin: 0 auto;
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-soft);
+  border: 1px solid var(--border);
   border-radius: 16px;
   padding: 36px;
 }
 
 .about-section > span {
   display: block;
-  color: var(--text-main);
+  color: var(--text);
   font-size: 16px;
   line-height: 1.75;
   margin-bottom: 22px;
@@ -214,8 +212,8 @@ main {
 .tech-used {
   display: inline-block;
   background-color: var(--bg-page);
-  color: var(--text-main);
-  border: 1px solid var(--border-soft);
+  color: var(--text);
+  border: 1px solid var(--border);
   padding: 6px 14px;
   margin: 5px 6px 5px 0;
   border-radius: 999px;
@@ -225,7 +223,7 @@ main {
 
 .line {
   height: 1px;
-  background-color: var(--border-soft);
+  background-color: var(--border);
   margin: 40px 0;
 }
 
@@ -233,7 +231,7 @@ main {
   max-width: 600px;
   margin: 0 auto;
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-soft);
+  border: 1px solid var(--border);
   border-radius: 16px;
   padding: 36px;
 }
@@ -243,7 +241,7 @@ main {
   text-align: center;
   font-size: 26px;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text);
   margin-bottom: 6px;
 }
 
@@ -269,7 +267,7 @@ label {
   display: block;
   font-size: 13px;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text);
   margin-bottom: 7px;
 }
 
@@ -284,7 +282,7 @@ textarea {
   font-family: inherit;
   font-size: 15px;
   line-height: 1.5;
-  color: var(--text-main);
+  color: var(--text);
   background-color: var(--bg-page);
   transition:
     border-color 0.25s ease,
@@ -305,7 +303,7 @@ input[type="email"]:focus,
 select:focus,
 textarea:focus {
   outline: none;
-  border-color: var(--accent-primary);
+  border-color: var(--accent);
   background-color: #f6fbf8;
 }
 
@@ -339,14 +337,14 @@ input[type="button"] {
 
 input[type="submit"],
 input[type="button"] {
-  background-color: var(--accent-primary);
+  background-color: var(--accent);
   color: #f3faf6;
   border: none;
 }
 
 input[type="submit"]:hover,
 input[type="button"]:hover {
-  background-color: var(--accent-hover);
+  background-color: var(--accent-dark);
   transform: translateY(-2px);
 }
 
@@ -357,8 +355,8 @@ input[type="reset"] {
 }
 
 input[type="reset"]:hover {
-  color: var(--text-main);
-  background-color: var(--accent-pill-bg);
+  color: var(--text);
+  background-color: var(--accent-soft);
 }
 
 .cards {
@@ -369,7 +367,7 @@ input[type="reset"]:hover {
 
 .card {
   background-color: var(--bg-surface);
-  border: 1px solid var(--border-soft);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 24px;
   width: calc(50% - 12px);
@@ -384,13 +382,13 @@ input[type="reset"]:hover {
 .card:hover {
   transform: translateY(-4px);
   border-color: var(--border-strong);
-  background-color: var(--bg-surface-elevated);
+  background-color: var(--accent-soft);
 }
 
 .card-title {
   font-size: 19px;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text);
   margin-bottom: 10px;
 }
 
@@ -406,20 +404,20 @@ input[type="reset"]:hover {
 }
 
 .card a {
-  color: var(--accent-primary);
+  color: var(--accent);
   text-decoration: none;
   font-size: 14px;
   font-weight: 700;
 }
 
 .card a:hover {
-  color: var(--accent-hover);
+  color: var(--accent-dark);
   text-decoration: underline;
 }
 
 footer {
   background-color: var(--bg-surface);
-  border-top: 1px solid var(--border-soft);
+  border-top: 1px solid var(--border);
   padding: 20px 24px;
   margin-top: 48px;
 }
@@ -446,7 +444,7 @@ footer {
 
 .footer-links a:hover {
   transform: translateY(-4px);
-  background-color: var(--accent-pill-bg);
+  background-color: var(--accent-soft);
 }
 
 .profile-icon {
