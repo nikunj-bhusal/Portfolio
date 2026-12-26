@@ -40,7 +40,7 @@ nav {
   justify-content: center;
   gap: 8px;
   background-color: var(--bg-surface);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   border-radius: 999px;
 }
 
@@ -59,7 +59,7 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--text);
+  color: var(--accent-dark);
   background-color: var(--accent-soft);
 }
 
@@ -172,18 +172,18 @@ main {
 .page-title {
   display: block;
   text-align: center;
-  font-size: 34px;
+  font-size: 2.5rem;
   line-height: 1.25;
   font-weight: 700;
   color: var(--text);
-  margin-bottom: 8px;
+  margin-bottom: 18px;
 }
 
 .page-subtitle {
   display: block;
   text-align: center;
   color: var(--text-muted);
-  font-size: 15px;
+  font-size: 1rem;
   margin-bottom: 32px;
 }
 
@@ -199,7 +199,7 @@ main {
 .about-section > span {
   display: block;
   color: var(--text);
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.75;
   margin-bottom: 22px;
 }
@@ -207,13 +207,13 @@ main {
 .tech-used {
   display: inline-block;
   background-color: var(--bg-page);
-  color: var(--text);
+  color: var(--text-muted);
   border: 1px solid var(--border);
   padding: 6px 14px;
   margin: 5px 6px 5px 0;
   border-radius: 999px;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 0.75rem;
+  font-weight: bold;
 }
 
 .line {
@@ -234,8 +234,8 @@ main {
 .contact-heading {
   display: block;
   text-align: center;
-  font-size: 26px;
-  font-weight: 700;
+  font-size: 1.75rem;
+  font-weight: bolder;
   color: var(--text);
   margin-bottom: 6px;
 }
@@ -243,7 +243,7 @@ main {
 .contact-subtext {
   display: block;
   text-align: center;
-  font-size: 14px;
+  font-size: 0.9rem;
   color: var(--text-muted);
   margin-bottom: 24px;
 }
@@ -260,8 +260,8 @@ main {
 
 label {
   display: block;
-  font-size: 13px;
-  font-weight: 700;
+  font-size: 1rem;
+  font-weight: bold;
   color: var(--text);
   margin-bottom: 7px;
 }
@@ -275,7 +275,7 @@ textarea {
   border: 1px solid var(--border-strong);
   border-radius: 8px;
   font-family: inherit;
-  font-size: 15px;
+  font-size: 0.85rem;
   line-height: 1.5;
   color: var(--text);
   background-color: var(--bg-page);
