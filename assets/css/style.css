@@ -47,8 +47,8 @@ nav {
 nav a {
   color: var(--text-muted);
   text-decoration: none;
-  font-size: 13px;
-  font-weight: 600;
+  font-size: 0.8rem;
+  font-weight: bolder;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   padding: 9px 22px;
@@ -72,7 +72,7 @@ nav a.active {
 main {
   flex: 1;
   width: 100%;
-  max-width: 960px;
+  max-width: 750px;
   margin: 48px auto;
   padding: 0 24px;
 }
@@ -81,7 +81,7 @@ main {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 56px;
+  gap: 55px;
   padding: 52px 8px 64px;
   border-bottom: 1px solid var(--border);
 }
@@ -92,34 +92,28 @@ main {
 }
 
 .home-hero strong {
-  display: block;
-  font-size: 44px;
-  line-height: 1.15;
-  font-weight: 700;
+  font-size: 2.5rem;
   color: var(--text);
-  margin-bottom: 10px;
 }
 
 .role-text {
   display: inline-block;
-  font-size: 18px;
-  font-weight: 600;
+  font-size: 1.25rem;
+  font-weight: bold;
   color: var(--accent);
   margin-bottom: 18px;
 }
 
 .home-hero-subtitle {
-  display: block;
-  max-width: 480px;
+  display: inline-block;
   margin-bottom: 28px;
   color: var(--text-muted);
-  font-size: 16px;
-  line-height: 1.75;
+  font-size: 1rem;
 }
 
 .hero-pfp-frame {
   flex-shrink: 0;
-  padding: 6px;
+  padding: 0.35em;
   border-radius: 50%;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-strong);
@@ -129,8 +123,9 @@ main {
   width: 210px;
   height: 210px;
   border-radius: 50%;
-  object-fit: cover;
   display: block;
+  object-fit: cover;
+  object-position: 50% 25%;
   background-color: var(--bg-page);
 }
 
